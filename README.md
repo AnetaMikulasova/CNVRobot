@@ -376,7 +376,7 @@ Subclonal analysis is defined by parameters ending with `_SUB`. If no subclonal 
 ## 12. Outputs
 
 ### 12.1. Data outputs
-`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/data/`  
+`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/MAIN_ID/data/`  
 - `...allelicCounts...rds` - RDS file with SNP zygosity collection
 - `...counts...hdf` - HDF5 file with coverage collection
 - `...denoisedCR...tsv` - TSV file with denoised coverage data
