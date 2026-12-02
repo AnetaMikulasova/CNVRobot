@@ -385,13 +385,13 @@ Subclonal analysis is defined by parameters ending with `_SUB`. If no subclonal 
 - `...SEGMENTS...REPORT...tsv` - TSV file with segmentation, annotation, and variant origin prediction, contains ONLY abnormal segments
 
 ### 12.2. Plot outputs
-`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/plot_SETTING/plot/`
+`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/MAIN_ID/plot_SETTING/plot/`
 - **genome** - Figure showing all chromosomes (contigs with centromere) extracted from the reference (usually chr1-chr22, chrX, and chrY)
 - **chromosome** - Figure is generated for each chromosome
 - **/detail/** - Folder with figures generated for each abnormal segment (does not include sub-clonal findings)
 
 ### 12.3. IGV outputs
-`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/plot_SETTING/IGV/`  
+`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/MAIN_ID/plot_SETTING/IGV/`  
 
 - `..._abnormal_CN_segments.bed` - BED file with segments for DNA losses and gains
 - `..._abnormal_LOH_segments.bed` - BED file with segments for LOH (any regions with deviation from heterozygosity, which can be due to deletion, cnnLOH or gain); generated only if LOH region(s) were detected
@@ -412,17 +412,17 @@ Subclonal analysis is defined by parameters ending with `_SUB`. If no subclonal 
 
 ### 12.4. CNVkit
 #### 12.4.1. Data outputs
-`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/data/`  
+`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/MAIN_ID/data/`  
 - `...(anti)targetcoverate.cnn` - CNN file with coverage collection
 - `...cnr` - denoised coverage data
 - `...SEGMENTS...CNVkit.tsv` - TSV files with segmentation, same as above, just generated using CNVkit data
 #### 12.4.2 Plot and IGV outputs
-`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/plot_SETTING/cnvkit_plot/`
-`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/plot_SETTING/cnvkit_IGV/`  
+`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/MAIN_ID/plot_SETTING/cnvkit_plot/`
+`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/MAIN_ID/plot_SETTING/cnvkit_IGV/`  
 - same as above, just generated using CNVkit data
 
 ### 12.5. ASCAT
-`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/ascat.../`
+`/CNVRobot/Processing/Results/PROJECT_ID/PROJECT_ID_SETTING/MAIN_ID/ascat.../`
 - contains data outputs from ASCAT (`/data/`) and IGV files (`/IGV/`)
 - note, this is still a work in progress
 
